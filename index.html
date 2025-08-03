@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!-- Configuración básica del documento -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sogamoso, Boyacá - Ciudad del Sol y del Acero</title>
+
+  <style>
+    /* Estilos embebidos para cumplir con la entrega en un solo archivo */
+    /* Colores con buen contraste y diseño responsive para accesibilidad */
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f9f9f9;
+      color: #333;
+      margin: 0;
+      padding: 0;
+    }
+
+    header, nav, main, section, article, aside, footer {
+      padding: 20px;
+      margin: 10px;
+    }
+
+    header {
+      background-color: #004d40;
+      color: white;
+    }
+
+    .logo-titulo {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .logo {
+      width: 60px;
+      height: auto;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+      padding: 0;
+      margin-top: 10px;
+    }
+
+    nav a {
+      color: gold;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: white;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 8px;
+    }
+
+    aside {
+      background-color: #eee;
+      padding: 15px;
+      border-radius: 6px;
+    }
+
+    form label {
+      display: block;
+      margin-top: 10px;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+    }
+
+    button {
+      margin-top: 10px;
+      padding: 10px 20px;
+      background-color: #004d40;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+
+    .imagen-historia {
+      display: flex;
+      justify-content: center;
+      margin-top: 20px;
+    }
+
+    .imagen-historia img {
+      max-width: 90%;
+      height: auto;
+    }
+
+    .tarjeta-lugar {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      margin-top: 15px;
+      flex-direction: row;
+    }
+
+    .imagen-lugar {
+      width: 200px;
+      border-radius: 8px;
+    }
+
+    @media (max-width: 768px) {
+      .tarjeta-lugar {
+        flex-direction: column-reverse;
+        text-align: center;
+      }
+    }
+
+    footer {
+      background-color: #004d40;
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+    }
+
+    .footer-text {
+      display: inline-flex;
+      align-items: center;
+      font-size: 18px;
+    }
+
+    .footer-text .logo-umb {
+      height: 60px;
+      margin-left: -25px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 
+    Propósito: Página informativa sobre Sogamoso, Boyacá.
+    Público: Turistas, estudiantes, personas interesadas en cultura local.
+    Estructura semántica aplicada.
+  -->
+
+  <!-- Encabezado principal con logo y navegación -->
+  <header>
+    <div class="logo-titulo">
+      <img src="assets/escudo.png" alt="Escudo de Sogamoso" class="logo">
+      <h1>Sogamoso, Boyacá</h1>
+    </div>
+    
+    <!-- Navegación accesible dentro del sitio -->
+    <nav>
+      <ul>
+        <li><a href="#historia">Historia</a></li>
+        <li><a href="#lugares">Lugares</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Sección de historia con contenido claro -->
+    <section id="historia">
+      <h2>Historia</h2>
+      <p>Sogamoso, conocida como la Ciudad del Sol, fue un importante centro religioso y político del pueblo muisca. Allí se encontraba el Templo del Sol, uno de los más sagrados de la cultura precolombina.</p>
+      <div class="imagen-historia">
+        <img src="assets/sogamoso.jpg" alt="Parque de la villa - Sogamoso">
+      </div>
+    </section>
+
+    <!-- Sección de lugares turísticos, cada uno como <article> -->
+    <section id="lugares">
+      <h2>Lugares turísticos</h2>
+
+      <!-- Cada sitio turístico como artículo semántico -->
+      <article class="tarjeta-lugar">
+        <img src="assets/templo_sol.jpg" alt="Templo del Sol en Sogamoso" class="imagen-lugar">
+        <div>
+          <h3>Templo del Sol</h3>
+          <p>Reconstrucción del templo muisca que honra al dios Sué, símbolo del sol y del conocimiento.</p>
+        </div>
+      </article>
+
+      <!-- Más artículos... -->
+
+      <article class="tarjeta-lugar">
+        <img src="assets/laguna_tota.jpg" alt="Vista panorámica de la Laguna de Tota" class="imagen-lugar">
+        <div>
+          <h3>Laguna de Tota</h3>
+          <p>La laguna más grande de Colombia, ubicada a pocos kilómetros de Sogamoso. Es un destino popular para quienes buscan paisajes andinos y actividades acuáticas.</p>
+        </div>
+      </article>
+
+      <article class="tarjeta-lugar">
+        <img src="assets/parque_laguito.jpg" alt="Parque El Laguito en Sogamoso" class="imagen-lugar">
+        <div>
+          <h3>Parque El Laguito</h3>
+          <p>Un espacio natural dentro de la ciudad ideal para caminatas, ejercicio, paseos en familia y momentos de tranquilidad junto al agua.</p>
+        </div>
+      </article>
+
+      <article class="tarjeta-lugar">
+        <img src="assets/mirador_cruz.jpg" alt="Vista desde el Mirador de la Cruz en Sogamoso" class="imagen-lugar">
+        <div>
+          <h3>Mirador de la Cruz</h3>
+          <p>Ubicado en lo alto de una colina, este mirador ofrece una vista panorámica espectacular de Sogamoso. Es un lugar perfecto para ver el amanecer o atardecer y conectar con la naturaleza.</p>
+        </div>
+      </article>
+    </section>
+
+    <!-- Contenido adicional con <aside> -->
+    <aside>
+      <h2>Dato adicional</h2>
+      <p>Sogamoso también es reconocida como la ciudad del acero por su tradición industrial y minera.</p>
+    </aside>
+
+    <!-- Sección de contacto accesible con <form> y <label> -->
+    <section id="contacto">
+      <h2>Contáctanos</h2>
+      <form>
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre" required>
+
+        <label for="comentario">Comentario:</label>
+        <textarea id="comentario" name="comentario" rows="4" required></textarea>
+
+        <!-- Botón con atributo ARIA para accesibilidad -->
+        <button type="submit" aria-label="Enviar comentario sobre Sogamoso">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- Pie de página con créditos -->
+  <footer>
+    <p class="footer-text">
+      &copy; GERMAN PATIÑO |
+      <img src="assets/logo_umb.png" alt="Logo Universidad Manuela Beltrán" class="logo-umb">
+    </p>
+  </footer>
+
+</body>
+</html>
+
