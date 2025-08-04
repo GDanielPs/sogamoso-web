@@ -36,7 +36,7 @@ Se aplicaron las siguientes buenas prácticas para hacer la página accesible:
 
 ## 🖥️ Diseño responsive
 
-El diseño fue adaptado para verse correctamente en dispositivos móviles y de escritorio. Se utilizó `@media` queries para ajustar la distribución del contenido según el ancho de pantalla.
+El diseño fue adaptado para verse correctamente en dispositivos móviles y de escritorio. Se utilizó `@media` para ajustar la distribución del contenido según el ancho de pantalla.
 
 ---
 
